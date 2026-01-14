@@ -47,3 +47,7 @@ This project demonstrates:
 - Version-controlled Power BI development
 - Analytics storytelling best practices
 - Readiness for CI/CD-enabled BI workflows
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](assets/hr_dashboard.png)
